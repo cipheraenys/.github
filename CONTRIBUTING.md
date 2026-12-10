@@ -5,7 +5,7 @@ Use this guide where the repository gives no specific instructions.
 
 ## Pull requests
 
-- Keep each pull request to one logical change. Explain why it is needed and
+- Keep unrelated changes in separate pull requests. Explain why the change is needed and
   link the issue if there is one.
 - Describe how you checked the change and what you found.
 - Follow the repository’s commit convention.
