@@ -2,7 +2,7 @@
 
 Do not open a public issue. Instead:
 
-- Use GitHub's private vulnerability reporting (the repository's Security tab, if enabled), or
+- Open the affected repository's **Security** tab and select **Report a vulnerability** if available, or
 - email cipheraenys@gmail.com.
 
 Include the repo, the affected version or commit, and how to reproduce. Expect an

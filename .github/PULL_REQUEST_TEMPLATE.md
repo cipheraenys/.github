@@ -1,7 +1,8 @@
 ## What changed and why?
 
-## Checklist
+<!-- Link the issue if there is one. -->
 
-- [ ] Describe how the change was checked.
-- [ ] Keep the pull request focused on one change.
-- [ ] Document any non-obvious decisions.
+## How did you test it?
+
+<!-- Give the command or manual check, and the result.
+     Note any relevant checks you could not run. -->

@@ -6,14 +6,14 @@ body:
     id: environment
     attributes:
       label: Environment
-      description: Include the environment if relevant.
+      description: Where did you see the problem? Include relevant versions or settings.
     validations:
       required: false
   - type: textarea
     id: what
     attributes:
       label: What happened
-      description: Expected vs. actual, with logs if any.
+      description: Describe what you expected and what you saw. Include relevant error messages.
     validations:
       required: true
   - type: textarea
