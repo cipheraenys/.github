@@ -2,7 +2,6 @@
 
 <!-- Link the issue if there is one. -->
 
-## How did you test it?
+## How did you check this change?
 
-<!-- Give the command or manual check, and the result.
-     Note any relevant checks you could not run. -->
+<!-- Describe what you checked and what you found. -->

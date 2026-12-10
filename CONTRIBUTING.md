@@ -1,19 +1,18 @@
 # Contributing
 
-Start with the README in the repository you want to change. Follow its instructions for building or checking the change, where applicable.
+Follow the contribution instructions in the repository you want to change.
+Use this guide where the repository gives no specific instructions.
 
 ## Pull requests
 
 - Keep each pull request to one logical change. Explain why it is needed and
   link the issue if there is one.
-- Say what you tested, and what happened. If you could not
-  run a relevant check, say which one.
-- Use [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): summary`.
-- Keep comments and documentation brief. Explain decisions that are hard to
-  infer from the code.
+- Describe how you checked the change and what you found.
+- Follow the repository’s commit convention.
+- Explain non-obvious decisions.
 
 ## Reporting problems
 
-Use the bug report form in the affected repository. For vulnerabilities,
-follow the [security policy](https://github.com/cipheraenys/.github/blob/main/SECURITY.md)
-and report privately.
+Use the affected repository’s issue tracker. Report suspected vulnerabilities
+privately through its security policy or, if it has none, the
+[shared security policy](https://github.com/cipheraenys/.github/blob/main/SECURITY.md).
